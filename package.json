@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@hono/mcp": "^0.1.2",
-    "@modelcontextprotocol/sdk": "^1.17.4",
+    "@modelcontextprotocol/sdk": "^1.25.1",
     "hono": "^4.9.4",
     "zod": "^3"
   },

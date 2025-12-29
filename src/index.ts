@@ -58,7 +58,9 @@ app.use("*", async (c, next) => {
 
 const mcpServer = createMcpServer()
 app.all("/mcp", async (c) => {
-  const transport = new StreamableHTTPTransport()
+  const transport = new StreamableHTTPTransport({
+    enableDnsRebindingProtection: true,
+  })
   await mcpServer.connect(transport)
   return transport.handleRequest(c)
 })
